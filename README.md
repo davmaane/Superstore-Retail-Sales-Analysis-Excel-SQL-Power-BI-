@@ -1,5 +1,5 @@
 
-# 🛒 Superstore Retail Revenue & Profitability Analysis (Excel, SQL & Power BI)
+# 🛒 Superstore Sales Revenue & Profitability Analysis (Excel, SQL & Power BI)
 
 An end-to-end data analytics project combining **Microsoft Excel**, **MySQL**, and **Power BI** to audit, clean, analyze, and visualize **1,500+ retail transactions (2023–2025)** uncovering regional growth trends, product profitability drivers, and the exact discount threshold where orders turn unprofitable.
 
@@ -37,9 +37,8 @@ Retail leadership needed visibility into why net profits were shrinking despite 
 * **Dataset:** Superstore Retail Sales Dataset (`1,518` raw records → `1,500` clean unique records across `21` columns, ranging **2023–2025**).
 * **Repository Files:**
   * `Superstore_Audit_and_Validation.xlsx` — Initial Excel data quality audit and helper columns.
-  * `Superstore_Cleaning_and_EDA.sql` — Complete MySQL data cleaning script and exploratory SQL analysis queries.
-  * `Superstore_Sales_Dashboard.pbix` — Interactive 2-page Power BI report.
-
+  * `superstore_sales .sql` — Complete MySQL data cleaning script and exploratory SQL analysis queries.
+  * `Superstore Sales bi.pbix` — Interactive 2-page Power BI report.
 ---
 
 ## Data Cleaning & Preparation (Excel & MySQL)
