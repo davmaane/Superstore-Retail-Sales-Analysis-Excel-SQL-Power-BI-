@@ -105,10 +105,9 @@ Dashboard Preview:
 ---
 
 ## Actionable Business Recommendations
-1. **Cap Standard Promotional Discounts at 30%:** Implement an automated approval gate for any discount above **30%**, as orders beyond that threshold consistently lose money (**-$62.93K** net loss) and account for the bulk of the company's **35.8% loss-making order rate**.
-2. **Adopt Margin-Based Discounting Instead of Flat Storewide Discounts:** Tailor discount limits by product margin—allowing moderate promotions (`20%–26%`) on high-margin items like **Phones**, **Machines**, and **Chairs** while restricting discounts on low-margin **Office Supplies** (**Paper**, **Storage**, **Binders**).
-3. **Replicate Central Region Pricing & Bundling Strategies:** Audit promotional strategies in lower-margin regions against the **Central region (12.83% margin)** and bundle low-profit items (**Paper** and **Binders**) with high-margin **Technology** purchases to lift overall order profitability.
-
+1. The company should max promotional discounts at 30% and require approval for anything higher. Orders discounted above 30% consistently lose money, accounting for $62.93K in losses and driving much of the company's 35.8% loss-making order rate.
+2. Discount limits should be based on product margins. Items with high margins like Phones, Machines, and Chairs can comfortably be moderately discounted at 20% to 26% and still stay profitable, while low-margin Office Supplies like Paper, Storage, and Binders need lower discount limits so they do not wipe out profits..
+3. Regional managers should review what is working in the Central region, which leads the company with a 12.83% profit margin, and apply those same strategies to lower-margin regions.
 ---
 
 ## Limitations
