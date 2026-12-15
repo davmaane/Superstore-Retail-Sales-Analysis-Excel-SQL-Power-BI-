@@ -47,13 +47,13 @@ Retail leadership needed visibility into why net profits were shrinking despite 
 ---
 
 ## Data Cleaning & Preparation (Excel & MySQL)
-1. **Initial Audit & Staging Schema Ingestion:** Profiled the raw CSV in **Excel** to log formatting issues and missing values . Created a `TEXT` staging table in **MySQL** with column headers so all **1,518 raw rows** ingested cleanly without dropping records containing `$` currency strings or blank fields.
+1. **Initial Audit & Staging Schema Ingestion:** Previewed the raw CSV in **Excel** to log formatting issues and missing values . Created a `TEXT` staging table in **MySQL** with column headers so all **1,518 raw rows** ingested cleanly without dropping records containing `$` currency strings or blank fields.
 2. **Deduplication (`ROW_NUMBER()`):** Identified and removed **18 duplicate records** partitioned by `Order_ID`, `Product_ID`, `Sales`, and `Quantity`, leaving **1,500 unique transactions**.
 3. **Date Standardization:** Parsed three inconsistent date formats (`YYYY/MM/DD`, `DD-MM-YYYY`, and `MM/DD/YYYY`) across `Order_Date` and `Ship_Date` using `SUBSTRING_INDEX()` and `STR_TO_DATE()`, then converted both columns to proper `DATE` data types.
 4. **Currency & Accounting Loss Cleanup:** Stripped `$` and `,` characters from `Sales` and `Profit`, and converted accounting parentheses `($XX.XX)` into negative numbers (`-XX.XX`) before casting both columns to `DECIMAL(10, 2)` preserving all loss-making transactions.
 5. **Missing Value Imputation (Self-Joins):**
    * **Profit (`48` blank rows):** Calculated average profit margins (`Profit / Sales`) grouped by `(Sub_Category, Discount)` from populated rows and applied those benchmark margins (`Sales * avg_margin`) to fill missing `Profit` entries.
-   * **Postal Code (`150` blank rows):** Backfilled `31` zip codes via a `City + State` self-join and populated the remaining `119` Burlington, Vermont rows with `05401`after research .
+   * **Postal Code (`150` blank rows):** Backfilled `31` zip codes via a `City + State` self-join and populated the remaining `119` Burlington, Vermont rows with `05401` after research .
 6. **Text, Typo & Quantity Standardization:** Trimmed whitespace, standardized casing on `Ship_Mode` and `Segment`, corrected `'Californa'` → `'California'`, unified `'New York'` → `'New York City'`, fixed **28 negative `Quantity` entries**, and applied Title Case to `Customer_Name` in **Power Query**.
 
 ---
