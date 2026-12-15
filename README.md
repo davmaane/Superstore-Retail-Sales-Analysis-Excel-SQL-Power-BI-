@@ -36,9 +36,9 @@ Retail leadership needed visibility into why net profits were shrinking despite 
 ## Dataset & Multi-Tool Workflow
 * **Dataset:** Superstore Retail Sales Dataset (`1,518` raw records → `1,500` clean unique records across `21` columns, ranging **2023–2025**).
 * **Repository Files:**
-  * `Superstore_Sales_Raw.csv` = Raw dataset before cleaning
+  * `Superstore_Sales_Raw.csv` — Raw dataset before cleaning
   * `Superstore_Sales_audit.csv` — Initial Excel data quality audit and helper columns.
-  * `Superstore_sales cleaned .csv` - Final SQL-cleaned dataset feeding Power BI
+  * `Superstore_sales cleaned .csv` — Final SQL-cleaned dataset feeding Power BI
   * `superstore_sales .sql` — Complete MySQL data cleaning script and exploratory SQL analysis queries.
   * `Superstore Sales bi.pbix` — Interactive 2-page Power BI report.
 ---
