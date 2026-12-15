@@ -6,7 +6,7 @@ An end-to-end data analytics project combining **Microsoft Excel**, **MySQL**, a
 ### Page 1 - Superstore Revenue & Profitability Overview
 Dashboard Preview:
 
-<img width="1322" height="736" alt="image" src="https://github.com/user-attachments/assets/b8bfd094-bf7f-4c48-8937-b5321c1d91cc" />
+<img width="1322" height="742" alt="image" src="https://github.com/user-attachments/assets/469d063a-bc0b-4cd4-93e9-945e0ea28888" />
 
 
 ## Table of Contents
