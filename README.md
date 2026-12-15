@@ -3,8 +3,11 @@
 
 An end-to-end data analytics project combining **Microsoft Excel**, **MySQL**, and **Power BI** to audit, clean, analyze, and visualize **1,500+ retail transactions (2023–2025)** uncovering regional growth trends, product profitability drivers, and the exact discount threshold where orders turn unprofitable.
 
-![Page 1 - Superstore Revenue & Profitability Overview](<img width="1322" height="736" alt="image" src="https://github.com/user-attachments/assets/b8bfd094-bf7f-4c48-8937-b5321c1d91cc" />
-)
+### Page 1 - Superstore Revenue & Profitability Overview
+Dashboard Preview:
+
+<img width="1322" height="736" alt="image" src="https://github.com/user-attachments/assets/b8bfd094-bf7f-4c48-8937-b5321c1d91cc" />
+
 
 ## Table of Contents
 - [Project Overview](#project-overview)
@@ -82,8 +85,13 @@ Loss-Making Order Rate = DIVIDE([Loss-Making Orders], [Total Orders], 0)
 Avg Shipping Days = AVERAGEX('Superstore_Cleaned', DATEDIFF('Superstore_Cleaned'[Order_Date], 'Superstore_Cleaned'[Ship_Date], DAY))
 ```
 
-![Page 2 - Discount Impact & Product Profitability Analysis](<img width="1323" height="742" alt="image" src="https://github.com/user-attachments/assets/dd198e89-db8d-4497-868a-df539bc5d52b" />
-)
+! 
+### Page 2 - Discount Impact & Product Profitability Analysis
+Dashboard Preview:
+
+
+<img width="1323" height="742" alt="image" src="https://github.com/user-attachments/assets/dd198e89-db8d-4497-868a-df539bc5d52b" />
+
 
 ---
 
