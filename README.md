@@ -85,7 +85,7 @@ Loss-Making Order Rate = DIVIDE([Loss-Making Orders], [Total Orders], 0)
 Avg Shipping Days = AVERAGEX('Superstore_Cleaned', DATEDIFF('Superstore_Cleaned'[Order_Date], 'Superstore_Cleaned'[Ship_Date], DAY))
 ```
 
-! 
+
 ### Page 2 - Discount Impact & Product Profitability Analysis
 Dashboard Preview:
 
